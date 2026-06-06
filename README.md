@@ -8,3 +8,5 @@ Features:
 - Payroll Management
 
 Developed by Yogeshwar More
+## Project Output
+![Output](output.jpg)
